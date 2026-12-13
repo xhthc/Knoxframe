@@ -1,0 +1,13 @@
+[package]
+name = "pz-proxy"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+pz-protocol = { path = "../pz-protocol" }
+pz-raknet = { path = "../pz-raknet" }
+
+[lints]
+workspace = true

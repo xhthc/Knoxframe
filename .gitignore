@@ -1,0 +1,32 @@
+# Build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Local reverse-engineering & oracle artifacts (NEVER commit game assets or decompiles)
+/local/
+/decompiled/
+/captures/
+/*.pzdump
+**/*.pzdump
+/tools/*.jar
+/game-data/
+
+# rust-anything local state & recordings
+/.rust-anything/
+/rust-anything-cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local agent instructions
+/AGENTS.md
+/GEMINI.md
+/.agents/
+/local-notes/
+*.log
+*.jfr
